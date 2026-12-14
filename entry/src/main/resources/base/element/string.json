@@ -1,0 +1,6 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "Network location provider" },
+    { "name": "NlpService_desc", "value": "Estimates the position from nearby WiFi networks and the IP address (BeaconDB)" }
+  ]
+}

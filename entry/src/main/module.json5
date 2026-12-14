@@ -1,0 +1,32 @@
+{
+  "module": {
+    "name": "entry",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "deviceTypes": [
+      "default",
+      "tablet"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "extensionAbilities": [
+      {
+        // Connected by the location service (lbsservice_network) when an app
+        // asks for a network location: const.location.nlp_service_name and
+        // const.location.nlp_ability_name name this bundle and ability.
+        "name": "NlpService",
+        "srcEntry": "./ets/nlpservice/NlpService.ets",
+        "description": "$string:NlpService_desc",
+        "type": "service",
+        "exported": true
+      }
+    ],
+    "requestPermissions": [
+      { "name": "ohos.permission.INTERNET" },
+      { "name": "ohos.permission.GET_NETWORK_INFO" },
+      { "name": "ohos.permission.GET_WIFI_INFO" },
+      { "name": "ohos.permission.GET_WIFI_PEERS_MAC" },
+      { "name": "ohos.permission.SET_WIFI_INFO" }
+    ]
+  }
+}
